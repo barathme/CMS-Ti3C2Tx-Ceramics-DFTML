@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Interfacial Adhesion and Elastic Properties of Ti₃C₂Tₓ/Ceramic Heterostructures: A DFT–Machine Learning Integrated Approach"
+message: "If you use this repository, please cite the associated article."
+type: software
+authors:
+  - family-names: "Bardeswaran"
+    given-names: "A."
+  - family-names: "Co-authors"
+    given-names: "Name(s)"
+repository-code: "https://github.com/<your-username>/CMS-Ti3C2Tx-Ceramics-DFTML"
+date-released: 2025-08-16
+license: "MIT"
